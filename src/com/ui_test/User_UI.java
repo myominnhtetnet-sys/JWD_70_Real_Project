@@ -13,6 +13,7 @@ public class User_UI {
 	public void showMessage() {
 		System.out.println("------Welcome-------");
 		System.out.println("1. Create Acount.\n2 login");
+		System.out.println();
 		System.out.print("Chose Option : ");
 		int option = sc.nextInt();
 		
